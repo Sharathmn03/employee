@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Management System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th {
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+    }
+    td {
+      padding: 10px;
+      text-align: center;
+    }
+    .add-btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+    .add-btn:hover {
+      background: #219150;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Employee Management System</h1>
+  </header>
+
+  <nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Employee List</a>
+    <a href="#">Add Employee</a>
+    <a href="#">Departments</a>
+    <a href="#">About</a>
+  </nav>
+
+  <div class="container">
+    <h2>Employee List</h2>
+    <a href="#" class="add-btn">+ Add Employee</a>
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Role</th>
+        <th>Department</th>
+        <th>Email</th>
+      </tr>
+      <tr>
+        <td>101</td>
+        <td>Amit Sharma</td>
+        <td>Software Engineer</td>
+        <td>IT</td>
+        <td>amit@example.com</td>
+      </tr>
+      <tr>
+        <td>102</td>
+        <td>Priya Nair</td>
+        <td>HR Manager</td>
+        <td>Human Resources</td>
+        <td>priya@example.com</td>
+      </tr>
+      <tr>
+        <td>103</td>
+        <td>Rohit Verma</td>
+        <td>Accountant</td>
+        <td>Finance</td>
+        <td>rohit@example.com</td>
+      </tr>
+    </table>
+  </div>
+
+</body>
+</html>
